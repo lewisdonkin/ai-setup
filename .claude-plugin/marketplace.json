@@ -1,0 +1,12 @@
+{
+  "name": "ai-setup",
+  "owner": {"name": "Lewis Donkin"},
+  "description": "AI Setup for Claude.",
+  "plugins": [
+    {
+      "name": "ai-setup",
+      "source": "./",
+      "description": "Shows which step your AI is on, and makes it read the folder's instructions first."
+    }
+  ]
+}

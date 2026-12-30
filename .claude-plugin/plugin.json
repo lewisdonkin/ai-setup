@@ -1,0 +1,8 @@
+{
+  "name": "ai-setup",
+  "displayName": "AI Setup",
+  "version": "0.1.0",
+  "description": "Shows which step your AI is on and which skills it used, makes it read a folder's instructions before changing anything there, and sets up the folders for you. Includes ICM Architect by Jake Van Clief.",
+  "author": {"name": "Lewis Donkin"},
+  "license": "MIT"
+}

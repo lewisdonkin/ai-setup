@@ -1,0 +1,9 @@
+{
+  "description": "All in ai_setup.py: a file change waits until the folder's own instructions are open, the step and skills in use are shown, and a chat that finishes without saving where it got to is asked once.",
+  "hooks": {
+    "SessionStart": [{"matcher": "startup|resume|clear|compact", "hooks": [{"type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/hooks/ai_setup.py\"", "timeout": 10}]}],
+    "PreToolUse": [{"matcher": "^(Edit|Write|MultiEdit|NotebookEdit)$", "hooks": [{"type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/hooks/ai_setup.py\"", "timeout": 10}]}],
+    "PostToolUse": [{"matcher": "^(Read|Skill|Bash|Edit|Write|MultiEdit|NotebookEdit)$", "hooks": [{"type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/hooks/ai_setup.py\"", "timeout": 10}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/hooks/ai_setup.py\"", "timeout": 10}]}]
+  }
+}
