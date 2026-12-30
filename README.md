@@ -15,7 +15,7 @@ You know when you give AI a job and then have no idea what it's doing? AI Setup 
 In Claude Code:
 
 ```
-/plugin marketplace add ljdonkin/ai-setup
+/plugin marketplace add lewisdonkin/ai-setup
 /plugin install ai-setup@ai-setup
 ```
 
